@@ -1,21 +1,8 @@
-```text
->>> import prepkit
->>> help(prepkit)
-Help on fork prepkitffix:
-```
-
-# prepkitffix
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="prepkitffix terminal banner" />
+</p>
 
 **PrepKit** is a small Windows app and command-line tool that gets game assets ready: it fixes the edge pixels of transparent sprites and normalizes audio loudness. This repository is a fork of [nyaridev/prepkit](https://github.com/nyaridev/prepkit) by nyaridev, copied on 21 October 2026, with no changes of its own <sup>[1]</sup>.
-
-| | |
-| --- | --- |
-| **Original author** | nyaridev |
-| **Upstream** | [nyaridev/prepkit](https://github.com/nyaridev/prepkit) |
-| **Written in** | Rust (core, CLI), TypeScript and React (UI), Tauri |
-| **Platform** | Windows 10 / 11 |
-| **Version** | 0.1.0 |
-| **License** | MIT |
 
 ```text
 Contents
